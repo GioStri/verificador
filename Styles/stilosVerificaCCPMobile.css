@@ -1,0 +1,412 @@
+﻿.container, .container-fluid {
+    padding-left: 6px;
+    padding-right: 15px;
+}
+
+.container, .container-fluid {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+    .container-fluid:after, .container-fluid:before, .container:after, .container:before, .row:after, .row:before {
+        display: table;
+        content: " ";
+    }
+
+*, :after, :before {
+    box-sizing: border-box;
+}
+
+.nav {
+    margin-bottom: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.navbar {
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 300;
+    min-height: 46px;
+}
+
+.navbar-right {
+    float: right !important;
+    margin-right: -15px;
+}
+
+.navbar-nav {
+    margin: 0;
+}
+
+.navbar-inverse {
+    background-color: #0C231E;
+    border-color: transparent;
+    font-family: Montserrat;
+}
+
+.sub-navbar {
+    background: #13322B;
+    margin-top: 46px;
+    width: 100%;
+    z-index: 1029;
+    font-family: Montserrat;
+}
+
+.navbar-brand {
+    float: left;
+    line-height: 25px;
+    height: 46px;
+    padding: 9px 15px;
+    font-size: 20px;
+}
+
+.navbar-fixed-top {
+    top: 0;
+}
+
+.navbar-inverse .navbar-brand, .navbar-inverse .navbar-nav > li > a, .navbar-inverse .navbar-text {
+    color: #fff;
+}
+
+.navbar-nav > li > a {
+    padding-top: 10.5px;
+    padding-bottom: 10.5px;
+}
+
+.navbar-nav > li > a {
+    line-height: 25px;
+}
+
+.nav > li > a {
+    padding: 10px 15px;
+}
+
+.nav > li, .nav > li > a {
+    display: block;
+    position: relative;
+}
+
+a {
+    background-color: transparent;
+}
+
+*, :after, :before {
+    box-sizing: border-box;
+}
+
+ol {
+    display: block;
+    list-style-type: decimal;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+}
+
+.row {
+    margin-left: -15px;
+    margin-right: -15px;
+}
+
+dl, ol, ul {
+    margin-top: 0;
+}
+
+.breadcrumb {
+    padding: 8px 5px;
+    margin-bottom: 25px;
+    list-style: none;
+    background-color: transparent;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+    .breadcrumb > li + li:before {
+        content: "\e600";
+        font-family: icogobmx;
+        font-size: 10px;
+        color: #545454;
+    }
+
+.navbar-collapse > .navbar-nav > li > a:hover {
+    color: #D4C19C;
+    background-color: rgba(255, 255, 255, .15);
+}
+
+.linea-division {
+    display: block;
+    unicode-bidi: isolate;
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+    overflow: hidden;
+    border-style: inset;
+    border-width: 1px;
+}
+
+.linea-titulo {
+    border-top-color: #DCE0E0;
+}
+
+.solo-lectura {
+    background-color: #fff !important;
+    cursor: text !important;
+}
+
+.progresofondo {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    filter: alpha(opacity=40);
+    opacity: 0.4;
+    -moz-opacity: 0.4;
+    background-color: #d1d5d8;
+}
+
+.progreso {
+    width: 300px;
+    text-align: center;
+    height: 60px;
+    background-color: White;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    display: block;
+    font-size: 12pt;
+}
+
+.row.equal-cols {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+    .row.equal-cols:before,
+    .row.equal-cols:after {
+        display: block;
+    }
+
+    .row.equal-cols > [class*='col-'] {
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+        .row.equal-cols > [class*='col-'] > * {
+            -webkit-flex: 1 1 auto;
+            -ms-flex: 1 1 auto;
+            flex: 1 1 auto;
+        }
+
+.pl-5 {
+    padding-left: 5%;
+}
+
+.text-label-left {
+    width: 100%;
+    text-align: left !important;
+}
+
+.subtitulo-seccion-h2 {
+    font-size: larger;
+    padding-bottom: 0em
+}
+
+.subtitulo-seccion-h3 {
+    font-size: larger;
+    padding-top: 1em !important;
+    padding-bottom: 0.5em !important;
+}
+
+.row-resultados-tabla {
+    padding: 0px 15px;
+}
+
+.div-resultado-tabla-header {
+    border-top: 1px solid #ddd;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    background: #f9f9f9;
+}
+
+.div-resultado-tabla-header-texto {
+    font-size: 14px;
+    margin: 0px;
+}
+
+.padding-cero {
+    padding: 0px;
+}
+
+.span-resultado-tabla {
+    padding: 8px;
+    font-weight: 300;
+}
+
+.panel-heading {
+    height: 40px !important;
+}
+
+.panel-title {
+    height: 40px !important;
+}
+
+.contenedor-acordeon-scroll {
+    height: 400px;
+    line-height: 1em;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    width: 100%;
+    border: 1px solid;
+}
+
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+    .container {
+        width: 95%;
+    }
+
+    .navbar {
+        font-size: 28px;
+        /*min-height:80px;*/
+    }
+
+    .sub-navbar {
+        margin-top: 80px;
+    }
+
+    /*Texto: Factura Electronica*/
+    .navbar-brand {
+        font-size: 36px;
+        height: 80px;
+        padding-top: 25px;
+    }
+
+        .navbar-brand > img {
+            height: 55px;
+            width: auto;
+        }
+
+    #cuerpo_principal {
+        margin-top: 80px;
+    }
+
+    .nav > li > a {
+        padding: 30px 15px;
+    }
+
+    .breadcrumb {
+        padding-top: 20px;
+    }
+
+    /*Calendario*/
+    .bootstrap-datetimepicker-widget {
+        width: 40%;
+    }
+
+    /*Titulo principal: Verificador del complemento Carta Porte*/
+    .tituloprincipalverifica {
+        font-size: 64px;
+        padding-bottom: 5px;
+        margin-bottom: 10px !important;
+    }
+
+    hr.red {
+        margin-bottom: 20px;
+    }
+
+    /*Icono de inicio: Casa*/
+    .breadcrumb .icon {
+        font-size: 20px;
+    }
+
+    /*Texto Inicio*/
+    .breadcrumb a {
+        font-size: 20px;
+    }
+
+    /*Logos del SAT*/
+    img.logo {
+        width: 50% !important;
+    }
+
+    /*Captcha*/
+    .captcha > img {
+        width: 90%;
+    }
+
+    /*Etiquetas Label*/
+    .control-label {
+        font-size: 24px;
+    }
+
+    /*Cajas de Texto Simples*/
+    .form-control {
+        font-size: 24px;
+        height: 50px;
+    }
+
+    /*Botones*/
+    .btn {
+        font-size: 32px;
+    }
+
+    /*Icono de calendario*/
+    .fa {
+        font-size: 24px;
+    }
+
+    /*Leyenda datos obligatorios*/
+    .text-vertical-align-button {
+        font-size: 20px;
+    }
+
+    /*Mensajes de Error*/
+    .form-text-error {
+        font-size: 20px;
+    }
+
+    .div-resultado-tabla-header-texto {
+        font-size: 24px;
+    }
+
+    .span-resultado-tabla {
+        font-size: 24px;
+    }
+
+    .subtitulo-seccion-h2 {
+        font-size: 28px;
+    }
+
+    .subtitulo-seccion-h3 {
+        font-size: 28px;
+    }
+
+    #DivAutoTransporte .col-sm {
+        width: 95%;
+    }
+
+    .contenedor-acordeon-scroll {
+        line-height: 2em;
+    }
+
+    .panel-heading {
+        height: 50px !important;
+    }
+
+    h4 > a {
+        font-size: 28px;
+    }
+}

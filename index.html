@@ -1,0 +1,1601 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<!-- Mirrored from verificacfdi.facturaelectronica.sat.gob.mx/verificaccp/default.aspx?IdCCP=CCC1DE50-B975-4092-9CD6-F21863440904&FechaOrig=2025-06-05T22:00:00&FechaTimb=2025-06-05T17:10:20 by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 27 Sep 2025 19:38:36 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta http-equiv="CACHE-CONTROL" content="NO-CACHE" />
+    <meta http-equiv="PRAGMA" content="NO-CACHE" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="X-UA-Compatible" content="IE=8;IE=9" />
+    <meta property="gobmxhelper" content="no plugins" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel="shortcut icon" href="https://verificacfdi.facturaelectronica.sat.gob.mx/Content/images/favicon.ico"
+        type="image/vnd.microsoft.icon" />
+    <link rel="icon" href="https://verificacfdi.facturaelectronica.sat.gob.mx/Content/images/favicon.ico"
+        type="image/vnd.microsoft.icon" />
+    <link href="Content/main.css" rel="stylesheet" />
+    <link href="Content/satMain.css" rel="stylesheet" />
+
+    <script src="Scripts/Jquery/jquery-3.1.1.js" type="text/javascript"></script>
+    <script src="Scripts/gobmx.js" type="text/javascript"></script>
+    <script src="Scripts/Jquery/jquery.maskedinput.js"></script>
+    <script src="Scripts/Jquery/FuncionesComunes.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+
+            $.mask.definitions['h'] = "[A-Fa-f0-9]";
+
+            $.each($("input[mascara]"), function () {
+                var patternMask = $(this).attr('mascara');
+                switch (patternMask) {
+                    case "9999-99-99":
+                        $(this).mask(patternMask, { placeholder: "_" });
+                        break;
+                    case "GUID":
+                        $(this).mask("hhhhhhhh-hhhh-hhhh-hhhh-hhhhhhhhhhhh");
+                        break;
+                    default:
+                        $(this).mask(patternMask);
+                        break;
+                }
+            });
+
+        });
+    </script>
+
+
+    <link href="Content/main.css" rel="stylesheet" />
+    <link href="Content/satMain.css" rel="stylesheet" />
+    <link href="Content/Acordion.css" rel="stylesheet" />
+    <link href="Styles/stilosVerificaCCP.css" rel="stylesheet" />
+    <script src="Scripts/Jquery/jquery-3.1.1.js" type="text/javascript"></script>
+    <script src="Scripts/Jquery/jquery.maskedinput.js"></script>
+    <script src="Scripts/Jquery/FuncionesComunes.js" type="text/javascript"></script>
+
+    <link href="Content/cartaporte/bootstrap.min.css" rel="stylesheet" />
+    <link href="Content/cartaporte/bootstrap-datetimepicker.min.css" rel="stylesheet" />
+    <link href="Content/cartaporte/font-awesome.min.css" rel="stylesheet" />
+
+    <script src="Scripts/cartaporte/bootstrap.min.js" type="text/javascript"></script>
+    <script src="Scripts/cartaporte/moment-with-locales.min.js" type="text/javascript"></script>
+    <script src="Scripts/cartaporte/bootstrap-datetimepicker.min.js" type="text/javascript"></script>
+
+    <link href="Styles/stilosVerificaCCPMobile.css" rel="stylesheet" />
+
+    <title>
+        Verificación de Comprobantes Fiscales Digitales por Internet
+    </title>
+</head>
+
+<body class="reduce">
+    <header>
+        <nav class="navbar navbar-inverse navbar-fixed-top noPrint" role="navigation">
+            <div class="container noPrint">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#navbarMainCollapse">
+                        <span class="sr-only">Interruptor de Navegación</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                    <a class="navbar-brand" style="padding-left:6px;" href="https://www.gob.mx/">
+                        <img src="Content/images/logoheader.svg" width="128" height="48"
+                            alt="Página de inicio, Gobierno de México">
+                    </a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="navbarMainCollapse">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li>
+                            <a href="https://www.gob.mx/tramites" style="text-decoration:none">Trámites</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/gobierno" style="text-decoration:none">Gobierno</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/busqueda" style="text-decoration:none">
+                                <span class="sr-only">Búsqueda</span>
+                                <i class="icon-search"></i>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+    <form method="post"
+        action="https://verificacfdi.facturaelectronica.sat.gob.mx/verificaccp/default.aspx?IdCCP=CCC1DE50-B975-4092-9CD6-F21863440904&amp;FechaOrig=2025-06-05T22%3a00%3a00&amp;FechaTimb=2025-06-05T17%3a10%3a20"
+        id="aspnetForm" class="form-horizontal" role="form">
+        <div class="aspNetHidden">
+            <input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+            <input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+            <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE"
+                value="dhwmNs8yKsVuGn6NcNcEZ5ntHmlPkNeLP1IJdCK6dZCFxgoLq2j1oKJitY8f+lsX+dyDSV7r86ztYYKOG4uouHDf4ScQwaAlRSi4y/f7OO4lFmRshhWZjcQkHMy6Hh7Dc3A/aMIxPXAkCG481E3gY6CPIORus+1m3UJXs93/6+1TsGp45JCr+KFKwy4iy9FR5W3sZowyTB4V8zcVCWd8iWa+pclFK/DjxWUb68S3IvhpnSlr3ESj7LNhxQV29s+AR5Mq7vOAH1lfj5N5abbefgA3GFSmlmRQf3hjPXNfLuvksQXOMrkvcvSNk89Cl2/q67iGCbT12yDgTr6Av4f4cq5l0ilN4vdtD7B9et/w39sypstt" />
+        </div>
+
+        <script type="text/javascript">
+            //<![CDATA[
+            var theForm = document.forms['aspnetForm'];
+            if (!theForm) {
+                theForm = document.aspnetForm;
+            }
+            function __doPostBack(eventTarget, eventArgument) {
+                if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+                    theForm.__EVENTTARGET.value = eventTarget;
+                    theForm.__EVENTARGUMENT.value = eventArgument;
+                    theForm.submit();
+                }
+            }
+            //]]>
+        </script>
+
+
+        <script
+            src="https://verificacfdi.facturaelectronica.sat.gob.mx/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZHwW6XRihCOnHM9egjAHbYcsLY6sfUAO2WNK0odN5m-KEJzYuA2&amp;t=638902746984251632"
+            type="text/javascript"></script>
+
+
+        <script
+            src="https://verificacfdi.facturaelectronica.sat.gob.mx/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvre3X8ZWwqH4mh_mh2swdHOa419xE7dsEhg76zJwJJT5HPsh60tkIzwsoXDPMfvdFUC1B_SbOVWXSgrd9y6IKmxZt9efQy7ltznf7cDP7VG0RR3JZZqAvVIUyAYahb6h5dQq0yQ1&amp;t=2a9d95e3"
+            type="text/javascript"></script>
+        <script
+            src="https://verificacfdi.facturaelectronica.sat.gob.mx/ScriptResource.axd?d=dwY9oWetJoJoVpgL6Zq8OLAEJC3xu1Pfe1Ir7eAOX3pN0ylPqFzMsWLiz0CK5kJS8DBWT6i3PuCxTfW_kTewO5G81I8qBTARy_FEQk4ZBoR2OdM1H2WAwfnb2Rqft7t-jLPB3w1dc7mEWF9lI-WHTw5V-u41&amp;t=2a9d95e3"
+            type="text/javascript"></script>
+        <div class="aspNetHidden">
+
+            <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="02ED0F2B" />
+            <input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+            <input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION"
+                value="JdBY5qSC0h9uuIrnGn1A1iVsM6S2DLdavEQjcy692ZIN/ZnQtPb/bj6ekfFHmQXnMZBNVIj2CbXULDD/wV1zXKupki1sPLEsmFN9A+/sQE6IEkHocZ9C4Du3Jl4mEEN2aMTPwXxtoLtvAFstr32RmdkYB8iN89j6YZBtQ3nL+pBX8rjhPPErF9yUyjehpKOykc0a0rg7YC3YydIFHa/vMxn5GikgnNrLXmZQTB0J0R34rN6A" />
+        </div>
+        <script type="text/javascript">
+            //<![CDATA[
+            Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'aspnetForm', ['tctl00$MainContent$UpnlBusqueda', ''], ['ctl00$MainContent$BtnBusqueda', ''], [], 90, 'ctl00');
+            //]]>
+        </script>
+
+
+        <main role="main">
+
+            <div id="cuerpo_principal" class="container top-buffer-submenu reduce">
+                <div id="encabezado" class="row">
+                    <div id="encabezadoPortal" class="noPrint">
+                        <nav class="navbar navbar-inverse sub-navbar navbar-fixed-top">
+                            <div class="container">
+                                <div class="navbar-header">
+                                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                                        data-target="#subenlaces">
+                                        <span class="sr-only">Interruptor de Navegación</span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                    </button>
+                                    <a class="navbar-brand"
+                                        href="https://verificacfdi.facturaelectronica.sat.gob.mx/">Factura
+                                        electrónica</a>
+                                </div>
+                            </div>
+                        </nav>
+
+                    </div>
+                </div>
+                <div id="cuerpo" style="margin-top: 25px" class="container  top-buffer-submenu reduce">
+
+                    <div id="ctl00_MainContent_UpnlBusqueda">
+
+                        <div class="container reduce">
+                            <div class="row">
+                                <ol class="breadcrumb" id="noPrint">
+                                    <li><a href="http://www.gob.mx/"><i class="icon icon-home"></i></a></li>
+                                    <li><a href="#">Inicio</a></li>
+                                </ol>
+                            </div>
+                            <div class="row">
+                                <img alt="Logo SHCP" class="logo shcp" src="Content/images/Logo_SHCP_SAT-.jpg"
+                                    style="height: 42px; width: 309px;" />
+                            </div>
+                            <div class="row">
+                                <h2 class="titulo font-reduce reduce-titulo tituloprincipalverifica">Verificador del
+                                    complemento Carta Porte</h2>
+                            </div>
+                            <hr class="red noPrint">
+
+                        </div>
+                        <label class="control-label" style="text-align:left !important">A través de esta opción, usted
+                            podrá verificar información del complemento Carta Porte del CFDI certificado por el
+                            SAT</label>
+
+                        <br class="noPrint" />
+                        <br class="noPrint" />
+                        <div class="row form-group noPrint equal-cols">
+                            <div class="col-sm-12 col-md-5 col-lg-4">
+                                <div class="text-label-left">
+                                    <span id="ctl00_MainContent_LblUUIDTitulo" class="control-label">Identificador del
+                                        Complemento Carta Porte</span>
+                                    <span class="form-text" id="marcaError_TxtIdCCP">*</span>:
+                                </div>
+                                <input name="ctl00$MainContent$TxtIdCCP" type="text"
+                                    value="CCC1DE50-B975-4092-9CD6-F21863440904" maxlength="36"
+                                    id="ctl00_MainContent_TxtIdCCP" class="form-control"
+                                    placeholder="________-____-____-____-____________"
+                                    style="text-transform: uppercase;" />
+                                <small class="form-text form-text-error" id="mensajeError_TxtIdCCP"
+                                    style="display: none">Este campo es obligatorio</small>
+                            </div>
+                            <div class="col-sm-12 col-md-3 col-lg-4">
+                                <div class="text-label-left">
+                                    <span id="ctl00_MainContent_LblRfcEmisorTitulo" class="control-label">Fecha y hora
+                                        de Origen</span>
+                                    <span class="form-text" id="marcaError_TxtFechaYHoraDeOrigen">*</span>:
+                                </div>
+                                <div id="ctl00_MainContent_datetimepicker1" class="input-group datexx">
+                                    <input name="ctl00$MainContent$TxtFechaYHoraDeOrigen" type="text"
+                                        value="2025-06-05 22:00:00" maxlength="20"
+                                        id="ctl00_MainContent_TxtFechaYHoraDeOrigen" class="form-control" />
+                                    <span class="input-group-addon"><span
+                                            class="glyphicon glyphicon-calendar"></span></span>
+                                </div>
+                                <small class="form-text form-text-error" id="mensajeError_TxtFechaYHoraDeOrigen"
+                                    style="display: none">Este campo es obligatorio</small>
+                            </div>
+                            <div class="col-sm-12 col-md-3 col-lg-4">
+                                <div class="text-label-left">
+                                    <span id="ctl00_MainContent_LblRfcReceptorTitulo" class="control-label">Fecha y hora
+                                        de Certificación</span>
+                                    <span class="form-text" id="marcaError_TxtFechaYHoraDeCertificacion">*</span>:
+                                </div>
+
+
+                                <div id="ctl00_MainContent_datetimepicker2" class="input-group datexx">
+                                    <input name="ctl00$MainContent$TxtFechaYHoraDeCertificacion" type="text"
+                                        value="2025-06-05 17:10:20" maxlength="20"
+                                        id="ctl00_MainContent_TxtFechaYHoraDeCertificacion" class="form-control" />
+                                    <span class="input-group-addon"><span
+                                            class="glyphicon glyphicon-calendar"></span></span>
+                                </div>
+
+                                <small class="form-text form-text-error" id="mensajeError_TxtFechaYHoraDeCertificacion"
+                                    style="display: none">Este campo es obligatorio</small>
+                            </div>
+                        </div>
+                        <div class="row form-group noPrint">
+                            <div>
+                                <div class="col-sm-5 col-md-3 col-lg-4">
+                                    <div id="captcha" class="captcha">
+                                        <img id="ctl00_MainContent_ImgCaptcha" class="captchaimage"
+                                            src="https://verificacfdi.facturaelectronica.sat.gob.mx/GeneraCaptcha.aspx?Data=bwkMqxHCoy0zLE/qpwYp3b2BbwX6oHZah4B7j0h7gQx15/HLTpYeaUax3R1DxAxcadCVwNYzrujrheBlj86oLzb6Rr6g8jK5+m7SZ1Bc//g=" />
+                                    </div>
+                                </div>
+                                <div class="col-sm-7 col-md-4 col-lg-4">
+                                    <span id="ctl00_MainContent_LblTitleCaptcha" class="control-label">Proporcione los
+                                        dígitos de la imagen</span><span class="form-text"
+                                        id="marcaError_TxtCaptchaNumbers">*</span>:
+                                    <input name="ctl00$MainContent$TxtCaptchaNumbers" type="text" maxlength="5"
+                                        id="ctl00_MainContent_TxtCaptchaNumbers" class="form-control" />
+                                    <small class="form-text form-text-error" id="mensajeError_TxtCaptchaNumbers"
+                                        style="display: none">Este campo es obligatorio</small>
+                                </div>
+                                <div class="col-sm-4 col-md-4 col-lg-4">
+                                    <br />
+                                    <input type="submit" name="ctl00$MainContent$BtnBusqueda" value="Verificar"
+                                        onclick="return performCheck();WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$MainContent$BtnBusqueda&quot;, &quot;&quot;, true, &quot;Busqueda&quot;, &quot;&quot;, false, false))"
+                                        id="ctl00_MainContent_BtnBusqueda" class="btn btn-primary pull-right" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12 form-group noPrint">
+                            <div class="col-md-8 pull-left text-muted text-vertical-align-button">
+                                * Datos obligatorios
+                            </div>
+
+                        </div>
+                        <div class="noPrint">
+                            <input type="hidden" name="ctl00$MainContent$hdnTotal" id="ctl00_MainContent_hdnTotal" />
+                            <input type="hidden" name="ctl00$MainContent$hdnSello" id="ctl00_MainContent_hdnSello" />
+                        </div>
+                        <span id="ctl00_MainContent_lblParam" class="noPrint"></span>
+                        <!--Validadores Folio Fiscal-->
+                        <!--Campos Requeridos-->
+                        <div class="noPrint">
+                            <div id="ctl00_MainContent_VsResumenErrores" class="col-md-12 alert alert-danger"
+                                style="color:Red;display:none;">
+
+                            </div>
+                            <br />
+                        </div>
+
+                        <!---RESULTADOS--->
+                        <div id="ctl00_MainContent_PnlResultados">
+                            <div class="row row-resultados-tabla">
+                                <div class="col-sm-12 col-md-6 col-lg-4 padding-cero">
+                                    <div class="div-resultado-tabla-header">
+                                        <span class="div-resultado-tabla-header-texto">Identificación del Complemento
+                                            Carta Porte</span>
+                                    </div>
+                                    <span id="ctl00_MainContent_LblIdCCP"
+                                        class="span-resultado-tabla">CCC1DE50-B975-4092-9CD6-F21863440904</span>
+                                </div>
+                                <div class="col-sm-12 col-md-6 col-lg-3 padding-cero">
+                                    <div class="div-resultado-tabla-header">
+                                        <span class="div-resultado-tabla-header-texto">Fecha hora de salida o llegada
+                                            origen</span>
+                                    </div>
+                                    <span id="ctl00_MainContent_LblFechaHoraSalidaLlegada"
+                                        class="span-resultado-tabla">05/06/2025 10:00:00 p. m.</span>
+                                </div>
+                                <div class="col-sm-8 col-md-6 col-lg-3 padding-cero">
+                                    <div class="div-resultado-tabla-header">
+                                        <span class="div-resultado-tabla-header-texto">Fecha y hora de
+                                            certificación</span>
+                                    </div>
+                                    <span id="ctl00_MainContent_LblFechaCertificacion"
+                                        class="span-resultado-tabla">05/06/2025 05:10:20 p. m.</span>
+                                </div>
+                                <div class="col-sm-4 col-md-6 col-lg-2 padding-cero">
+                                    <div class="div-resultado-tabla-header">
+                                        <span class="div-resultado-tabla-header-texto">Estatus del CFDI</span>
+                                    </div>
+                                    <span id="ctl00_MainContent_LblEstatus" class="span-resultado-tabla">Activo</span>
+                                </div>
+                            </div>
+                            <div id="ctl00_MainContent_DivAutoTransporte">
+
+                                <label class="control-label subtitulo-seccion-h2">Autotransporte</label>
+
+                                <div class="card">
+                                    <div class="row">
+                                        <div class="col-sm-12 col-md-12 col-lg-12">
+                                            <div style="padding-top: 0em !important">
+                                                <div class="row">
+
+                                                    <div class="col-sm-7 col-md-4 col-lg-4">
+
+                                                        <label class="control-label">Configuración Vehicular</label>
+                                                        <textarea name="ctl00$MainContent$AT_ConfiuracionVehicular"
+                                                            rows="2" cols="20"
+                                                            id="ctl00_MainContent_AT_ConfiuracionVehicular"
+                                                            class="form-control solo-lectura"
+                                                            style="height:150px;width:98%;resize: none;"
+                                                            disabled="">Camión-Remolque (10 llantas en el camión y 8 llantas en remolque)</textarea>
+
+                                                    </div>
+
+                                                    <div class="col-sm-5 col-md-2 col-lg-2">
+                                                        <span class="control-label">Placa VM</span>
+
+                                                        <input name="ctl00$MainContent$AT_PlacaVM" type="text"
+                                                            value="21AZ8Z" id="ctl00_MainContent_AT_PlacaVM"
+                                                            class="form-control solo-lectura" style="width:95%;"
+                                                            disabled="">
+                                                    </div>
+
+                                                    <div class="col-sm-12 col-md-6 col-lg-6">
+                                                        <label
+                                                            class="control-label subtitulo-seccion-h2">Remolques</label>
+                                                        <div class="card2">
+                                                            <div class="row">
+                                                                <div class="col-sm-6 col-md-6 col-lg-6">
+
+                                                                    <label class="control-label">Subtipo
+                                                                        Remolque</label>
+                                                                    <input name="ctl00$MainContent$AT_SubtipoRemolque1"
+                                                                        type="text" value="Caja Cerrada"
+                                                                        id="ctl00_MainContent_AT_SubtipoRemolque1"
+                                                                        class="form-control solo-lectura" disabled="">
+                                                                    <br>
+                                                                    <input name="ctl00$MainContent$AT_SubtipoRemolque2"
+                                                                        type="text"
+                                                                        id="ctl00_MainContent_AT_SubtipoRemolque2"
+                                                                        class="form-control solo-lectura" disabled="">
+
+                                                                </div>
+                                                                <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                    <label class="control-label">Placa</label>
+                                                                    <input name="ctl00$MainContent$AT_Placa1"
+                                                                        type="text" value="35UL4B"
+                                                                        id="ctl00_MainContent_AT_Placa1"
+                                                                        class="form-control solo-lectura" disabled="">
+                                                                    <br>
+                                                                    <input name="ctl00$MainContent$AT_Placa2"
+                                                                        type="text" id="ctl00_MainContent_AT_Placa2"
+                                                                        class="form-control solo-lectura" disabled="">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row" style="margin-top: 10px !important">
+                                        <div class="col-sm-14 col-md-12 col-lg-12">
+                                            <div title="Ubicaciones" class="card">
+                                                <div class="row">
+                                                    <div class="col-sm-12 col-md-12 col-lg-5">
+                                                        <label
+                                                            class="control-label subtitulo-seccion-h2">Ubicaciones</label>
+                                                        <div class="row">
+                                                            <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                <span class="control-label">Fecha y Hora del
+                                                                    Origen</span>
+
+                                                                <input name="ctl00$MainContent$AT_FechahoraDelOrigen"
+                                                                    type="text" value="05/06/2025 10:00:00 p. m."
+                                                                    id="ctl00_MainContent_AT_FechahoraDelOrigen"
+                                                                    class="form-control solo-lectura"
+                                                                    style="width:100%;" disabled="">
+
+                                                                <span class="control-label">Fecha y Hora del
+                                                                    destino</span>
+
+                                                                <input name="ctl00$MainContent$AT_FechahoraDelDestino"
+                                                                    type="text" value="07/06/2025 07:00:00 a. m."
+                                                                    id="ctl00_MainContent_AT_FechahoraDelDestino"
+                                                                    class="form-control solo-lectura"
+                                                                    style="width:100%;" disabled="">
+                                                            </div>
+                                                            <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                <span class="control-label">País de Origen</span>
+
+                                                                <input name="ctl00$MainContent$AT_PaisDeOrien"
+                                                                    type="text" value="México"
+                                                                    id="ctl00_MainContent_AT_PaisDeOrien"
+                                                                    class="form-control solo-lectura"
+                                                                    style="width:100%;" disabled="">
+                                                                <span class="control-label">Total Distancia
+                                                                    Recorrida</span>
+
+                                                                <input
+                                                                    name="ctl00$MainContent$AT_TotalDistanciaRecorrida"
+                                                                    type="text" value="391"
+                                                                    id="ctl00_MainContent_AT_TotalDistanciaRecorrida"
+                                                                    class="form-control solo-lectura"
+                                                                    style="width:100%;" disabled="">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-sm-12 col-md-12 col-lg-7"
+                                                        style="padding-top: 10px;">
+
+                                                        <div class="row">
+                                                            <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                <div class="card2">
+                                                                    <div class="row">
+                                                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                            <div class="input-group"
+                                                                                style="padding-top: 25px; padding-left: 20px">
+                                                                                <span
+                                                                                    class="control-label">Origen</span>
+                                                                                <span
+                                                                                    class="input-group-addon-verifica"><input
+                                                                                        id="ctl00_MainContent_AT_Origen1Kc"
+                                                                                        type="checkbox"
+                                                                                        name="ctl00$MainContent$AT_Origen1Kc"
+                                                                                        checked="checked"
+                                                                                        onclick="javascript: return false;"></span>
+                                                                            </div>
+                                                                            <div class="input-group"
+                                                                                style="padding-top: 25px; padding-left: 20px">
+                                                                                <span
+                                                                                    class="control-label">Destino</span>
+                                                                                <span
+                                                                                    class="input-group-addon-verifica"><input
+                                                                                        id="ctl00_MainContent_AT_Destino1Kc"
+                                                                                        type="checkbox"
+                                                                                        name="ctl00$MainContent$AT_Destino1Kc"
+                                                                                        onclick="javascript: return false;"></span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                            <label class="control-label">País</label>
+                                                                            <input name="ctl00$MainContent$AT_Pais1"
+                                                                                type="text" value="México"
+                                                                                id="ctl00_MainContent_AT_Pais1"
+                                                                                class="form-control solo-lectura"
+                                                                                disabled="">
+                                                                            <label class="control-label">Estado</label>
+                                                                            <input name="ctl00$MainContent$AT_Estado1"
+                                                                                type="text" value="PUE"
+                                                                                id="ctl00_MainContent_AT_Estado1"
+                                                                                class="form-control solo-lectura"
+                                                                                disabled="">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                <div class="card2">
+                                                                    <div class="row">
+                                                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                            <div class="input-group"
+                                                                                style="padding-top: 25px; padding-left: 20px;">
+                                                                                <span
+                                                                                    class="control-label">Origen</span>
+                                                                                <span
+                                                                                    class="input-group-addon-verifica"><input
+                                                                                        id="ctl00_MainContent_AT_Origen2Kc"
+                                                                                        type="checkbox"
+                                                                                        name="ctl00$MainContent$AT_Origen2Kc"
+                                                                                        onclick="javascript: return false;"></span>
+                                                                            </div>
+                                                                            <div class="input-group"
+                                                                                style="padding-top: 25px; padding-left: 20px;">
+                                                                                <span
+                                                                                    class="control-label">Destino</span>
+                                                                                <span
+                                                                                    class="input-group-addon-verifica"><input
+                                                                                        id="ctl00_MainContent_AT_Destino2Kc"
+                                                                                        type="checkbox"
+                                                                                        name="ctl00$MainContent$AT_Destino2Kc"
+                                                                                        checked="checked"
+                                                                                        onclick="javascript: return false;"></span>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="col-sm-6 col-md-6 col-lg-6">
+                                                                            <label class="control-label">País</label>
+                                                                            <input name="ctl00$MainContent$AT_Pais2"
+                                                                                type="text" value="México"
+                                                                                id="ctl00_MainContent_AT_Pais2"
+                                                                                class="form-control solo-lectura"
+                                                                                disabled="">
+                                                                            <label class="control-label">Estado</label>
+                                                                            <input name="ctl00$MainContent$AT_Estado2"
+                                                                                type="text" value="OAX"
+                                                                                id="ctl00_MainContent_AT_Estado2"
+                                                                                class="form-control solo-lectura"
+                                                                                disabled="">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row" style="margin-top: 10px !important">
+                                        <div class="col-sm-12 col-md-6 col-lg-5"
+                                            style="margin-bottom: 10px !important;">
+                                            <div title="AutoTransporte" class="card">
+                                                <div class="row">
+                                                    <div class="col-sm-4 col-md-4 col-lg-4">
+                                                        <label
+                                                            class="control-label subtitulo-seccion-h2">Mercancías</label>
+
+                                                        <label class="control-label">Número Total</label>
+                                                        <input name="ctl00$MainContent$AT_NumeroTotal" type="text"
+                                                            value="1" id="ctl00_MainContent_AT_NumeroTotal"
+                                                            class="form-control solo-lectura" disabled="">
+
+                                                    </div>
+                                                    <div class="col-sm-8 col-md-8 col-lg-8">
+                                                        <label class="control-label subtitulo-seccion-h2">Descripción
+                                                            Específica</label>
+                                                        <div class="input-group">
+                                                            <span class="control-label">Material Peligroso</span>
+                                                            <span class="input-group-addon-verifica"><input
+                                                                    id="ctl00_MainContent_AT_MaterialPeligrosoKc"
+                                                                    type="checkbox"
+                                                                    name="ctl00$MainContent$AT_MaterialPeligrosoKc"
+                                                                    onclick="javascript: return false;"></span>
+                                                        </div>
+                                                        <div class="input-group">
+                                                            <span class="control-label">Sector COFEPRIS</span>
+                                                            <span class="input-group-addon-verifica"><input
+                                                                    id="ctl00_MainContent_AT_SectorCOFEPRISKc"
+                                                                    type="checkbox"
+                                                                    name="ctl00$MainContent$AT_SectorCOFEPRISKc"
+                                                                    onclick="javascript: return false;"></span>
+                                                        </div>
+                                                        <div class="input-group">
+                                                            <span class="control-label">Guías Identificación</span>
+                                                            <span class="input-group-addon-verifica"><input
+                                                                    id="ctl00_MainContent_AT_GuiasIdentificacionKc"
+                                                                    type="checkbox"
+                                                                    name="ctl00$MainContent$AT_GuiasIdentificacionKc"
+                                                                    onclick="javascript: return false;"></span>
+                                                        </div>
+                                                        <div class="input-group">
+                                                            <span class="control-label">Hidrocarburos</span>
+                                                            <span class="input-group-addon-verifica"><input
+                                                                    id="ctl00_MainContent_AT_HidrocarburosKc"
+                                                                    type="checkbox"
+                                                                    name="ctl00$MainContent$AT_HidrocarburosKc"
+                                                                    onclick="javascript: return false;"></span>
+                                                        </div>
+                                                        <div class="input-group">
+                                                            <span class="control-label">Logística Inversa
+                                                                Recolección</span>
+                                                            <span class="input-group-addon-verifica"><input
+                                                                    id="ctl00_MainContent_AT_LogisticaInversaRecoleccionKc"
+                                                                    type="checkbox"
+                                                                    name="ctl00$MainContent$AT_LogisticaInversaRecoleccionKc"
+                                                                    onclick="javascript: return false;"></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-sm-12 col-md-6 col-lg-7"
+                                            style="margin-bottom: 10px !important;">
+                                            <div class="card">
+                                                <label class="control-label subtitulo-seccion-h2">Mercancía con Mayor
+                                                    Volumen</label>
+                                                <div class="row">
+                                                    <div class="col-sm-6 col-md-5 col-lg-3">
+                                                        <label class="control-label">Descripción</label>
+                                                        <input name="ctl00$MainContent$AT_Descripcion" type="text"
+                                                            value="AGUA NESTLE" id="ctl00_MainContent_AT_Descripcion"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-5 col-lg-3">
+                                                        <label class="control-label">Cantidad</label>
+                                                        <input name="ctl00$MainContent$AT_Cantidad" type="text"
+                                                            value="2184" id="ctl00_MainContent_AT_Cantidad"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-5 col-lg-3">
+                                                        <label class="control-label">Unidad</label>
+                                                        <input name="ctl00$MainContent$AT_Unidad" type="text"
+                                                            value="Paquete" id="ctl00_MainContent_AT_Unidad"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-5 col-lg-3">
+                                                        <label class="control-label">No. de Pedimento</label>
+                                                        <input name="ctl00$MainContent$AT_NumeroDePedimento" type="text"
+                                                            id="ctl00_MainContent_AT_NumeroDePedimento"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="panel-group" id="accordion">
+                                <div id="ctl00_MainContent_DivFiguraDeTransporte" class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title titulopanel-verifica">
+                                            <a data-toggle="collapse" data-parent="#accordion"
+                                                href="#collapseNum">Figura Transporte</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapseNum" class="panel-collapse collapse">
+                                        <div class="panel-body contenedor-acordeon-scroll">
+                                            <div class="row" style="margin: 4px 0px 0px 4px">
+                                                <label class="control-label subtitulo-seccion-h2">Tipos de
+                                                    Figura</label>
+
+                                                <div id="ctl00_MainContent_PnlTiposdeFigura">
+                                                    <div class="row equal-cols">
+                                                        <div class="col-sm-6 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Tipo de
+                                                                Figura</label><input type="text" value="Operador"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-6 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Número de
+                                                                Licencia</label><input type="text" value="DF00100685"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-6 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Número de Registro
+                                                                de Identidad Tributaria de la Figura</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-6 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Residencia Fiscal
+                                                                de la Figura</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                    </div><br>
+                                                </div>
+
+                                                <br>
+                                                <div id="ctl00_MainContent_PnlTiposdeFiguraLogRecDev">
+
+                                                    <hr class="linea-division">
+                                                    <label class="control-label subtitulo-seccion-h2">Logística
+                                                        Inversa/Recolección/Devolución</label>
+                                                    <div class="row">
+                                                        <div class="col-sm-6 col-md-3 col-lg-3"><label
+                                                                class="control-label">Bienes Transportados</label>
+                                                            <input type="text" value="50202301"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-6 col-md-5 col-lg-3"><label
+                                                                class="control-label">Descripción</label> <input
+                                                                type="text" value="Agua"
+                                                                class="form-control solo-lectura solo-lectura"
+                                                                disabled=""></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title titulopanel-verifica">
+                                            <a data-toggle="collapse" data-parent="#accordion"
+                                                href="#collapseNumOne">Datos Generales Carta Porte</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapseNumOne" class="panel-collapse collapse">
+                                        <div class="panel-body">
+                                            <div class="row" style="margin: 4px 0px 0px 4px">
+                                                <label class="control-label subtitulo-seccion-h2">Carta Porte</label>
+
+                                                <div class="row equal-cols">
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Transporte
+                                                            Internacional</label>
+                                                        <input name="ctl00$MainContent$DG_TransporteInter" type="text"
+                                                            value="No" id="ctl00_MainContent_DG_TransporteInter"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Entrada/Salida de
+                                                            Mercancía</label>
+                                                        <input name="ctl00$MainContent$DG_EntrsdsYSalidaSMercancia"
+                                                            type="text"
+                                                            id="ctl00_MainContent_DG_EntrsdsYSalidaSMercancia"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">País de Origen o
+                                                            Destino</label>
+                                                        <input name="ctl00$MainContent$DG_PaisDeOrigen" type="text"
+                                                            id="ctl00_MainContent_DG_PaisDeOrigen"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Mercancía</label>
+                                                        <input name="ctl00$MainContent$DG_Mercancia" type="text"
+                                                            value="AGUA NESTLE" id="ctl00_MainContent_DG_Mercancia"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Total Distancia
+                                                            Recorrida</label>
+                                                        <input name="ctl00$MainContent$DG_TotalDistanciaRecorrida"
+                                                            type="text" value="391"
+                                                            id="ctl00_MainContent_DG_TotalDistanciaRecorrida"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Registro
+                                                            ISTMO</label>
+                                                        <input name="ctl00$MainContent$DG_RegristroISTMO" type="text"
+                                                            id="ctl00_MainContent_DG_RegristroISTMO"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Ubicación Polo
+                                                            Origen</label>
+                                                        <input name="ctl00$MainContent$DG_UbicacionPoloOrigen"
+                                                            type="text" id="ctl00_MainContent_DG_UbicacionPoloOrigen"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-4 col-md-2 col-lg-2">
+                                                        <label class="control-label text-label-left">Ubicación Polo
+                                                            Destino</label>
+                                                        <input name="ctl00$MainContent$DG_UbiPoloDestino" type="text"
+                                                            id="ctl00_MainContent_DG_UbiPoloDestino"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+                                <div id="ctl00_MainContent_DivUbicaciones" class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title titulopanel-verifica">
+                                            <a data-toggle="collapse" data-parent="#accordion"
+                                                href="#collapsetree">Ubicaciones</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapsetree" class="panel-collapse collapse">
+                                        <div class="panel-body contenedor-acordeon-scroll">
+                                            <div id="ctl00_MainContent_PnlUbicaciones">
+                                                <div class="row" style="margin: 4px 0px 0px 4px"><label
+                                                        class="control-label subtitulo-seccion-h2">Ubicación</label>
+                                                    <div class="row equal-cols">
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Tipo de
+                                                                Ubicación</label><input type="text" value="Origen"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Identificación de
+                                                                la Ubicación</label><input type="text" value="OR000123"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">RFC del Remitente
+                                                                o Destinatario</label><input type="text"
+                                                                value="MAS880707J27" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre del
+                                                                Remitente o Destinatario</label><input type="text"
+                                                                value="Nestle Waters" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número de Registro
+                                                                de Identidad Tributaria</label><input type="text"
+                                                                value="" class="form-control solo-lectura" disabled="">
+                                                        </div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Residencia
+                                                                Fiscal</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número de
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre de
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Navegación
+                                                                Tráfico</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Fecha Hora de
+                                                                Salida o Llegada</label><input type="text"
+                                                                value="05/06/2025 10:00:00 p. m."
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg2"><label
+                                                                class="control-label text-label-left">Tipo
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Distancia
+                                                                Recorrida</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                    </div><br><label
+                                                        class="control-label subtitulo-seccion-h2">Domicilio</label>
+                                                    <div class="row equal-cols pl-5">
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">País</label><input
+                                                                type="text" value="México"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Código
+                                                                Postal</label><input type="text" value="74100"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Estado</label><input
+                                                                type="text" value="Puebla"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Municipio</label><input
+                                                                type="text" value="Tlahuapan"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Localidad</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Colonia</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Calle</label><input
+                                                                type="text" value="CARRETERA A SANTA CRUZ OTLATLA"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número
+                                                                Exterior</label><input type="text" value="680"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número
+                                                                Interior</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Referencia</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                    </div>
+                                                </div>
+                                                <hr class="linea-division">
+                                                <div class="row" style="margin: 4px 0px 0px 4px"><label
+                                                        class="control-label subtitulo-seccion-h2">Ubicación</label>
+                                                    <div class="row equal-cols">
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Tipo de
+                                                                Ubicación</label><input type="text" value="Destino"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Identificación de
+                                                                la Ubicación</label><input type="text" value="DE000456"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">RFC del Remitente
+                                                                o Destinatario</label><input type="text"
+                                                                value="TSP0004051I4" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre del
+                                                                Remitente o Destinatario</label><input type="text"
+                                                                value="Neto Oaxaca" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número de Registro
+                                                                de Identidad Tributaria</label><input type="text"
+                                                                value="" class="form-control solo-lectura" disabled="">
+                                                        </div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Residencia
+                                                                Fiscal</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número de
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre de
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Navegación
+                                                                Tráfico</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Fecha Hora de
+                                                                Salida o Llegada</label><input type="text"
+                                                                value="07/06/2025 07:00:00 a. m."
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg2"><label
+                                                                class="control-label text-label-left">Tipo
+                                                                Estación</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Distancia
+                                                                Recorrida</label><input type="text" value="391"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                    </div><br><label
+                                                        class="control-label subtitulo-seccion-h2">Domicilio</label>
+                                                    <div class="row equal-cols pl-5">
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">País</label><input
+                                                                type="text" value="México"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Código
+                                                                Postal</label><input type="text" value="68226"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Estado</label><input
+                                                                type="text" value="Oaxaca"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Municipio</label><input
+                                                                type="text" value="Magdalena Apasco"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Localidad</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Colonia</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Calle</label><input
+                                                                type="text"
+                                                                value="PLG DE BLV DE LAS NACIONES LT2 REPUBLICA DOMINICAN"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número
+                                                                Exterior</label><input type="text" value="SN"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número
+                                                                Interior</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Referencia</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="ctl00_MainContent_DivMercancias" class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title titulopanel-verifica">
+                                            <a data-toggle="collapse" data-parent="#accordion"
+                                                href="#collapsefour">Mercancías</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapsefour" class="panel-collapse collapse">
+                                        <div class="panel-body contenedor-acordeon-scroll">
+                                            <div id="ctl00_MainContent_PnlMercancias">
+                                                <div class="row" style="margin: 4px 0px 0px 4px"><label
+                                                        class="control-label subtitulo-seccion-h2">Mercancías</label>
+                                                    <div class="row equal-cols">
+                                                        <div class="col-sm-4 col-md-4 col-lg-2"><label
+                                                                class="control-label text-label-left">Peso Bruto
+                                                                Total</label><input type="text" value="26732"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-4 col-lg-2"><label
+                                                                class="control-label text-label-left">Unidad
+                                                                Peso</label><input type="text" value="Kilogramo"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-4 col-lg-2"><label
+                                                                class="control-label text-label-left">Peso Neto
+                                                                Total</label><input type="text" value="0"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-4 col-lg-3"><label
+                                                                class="control-label text-label-left">Número Total
+                                                                Mercancías</label><input type="text" value="1"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-4 col-lg-3"><label
+                                                                class="control-label text-label-left">Logística
+                                                                Inversa/Recolección/Devolución</label><input type="text"
+                                                                value="" class="form-control solo-lectura" disabled="">
+                                                        </div>
+                                                    </div><br>
+                                                    <hr class="linea-division"><label
+                                                        class="control-label subtitulo-seccion-h2">Mercancía</label>
+                                                    <div class="row pl-5 equal-cols">
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Bienes
+                                                                Transportados</label><input type="text" value="Agua"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Descripción</label><input
+                                                                type="text" value="AGUA NESTLE"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Cantidad</label><input
+                                                                type="text" value="2184"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Clave
+                                                                Unidad</label><input type="text" value="Paquete"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Unidad</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Material
+                                                                Peligroso</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Clave Material
+                                                                Peligroso</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Embalaje</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Peso en
+                                                                Kg</label><input type="text" value="26732"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Fracción
+                                                                Arancelaria</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Sector
+                                                                COFEPRIS</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre del
+                                                                Ingrediente Activo</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Nombre
+                                                                Químico</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Denominación
+                                                                Genérica del Producto</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Denominación
+                                                                Distintiva del Producto</label><input type="text"
+                                                                value="" class="form-control solo-lectura" disabled="">
+                                                        </div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Fabricante</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Fecha de
+                                                                Caducidad/Fecha de Reanálisis</label><input type="text"
+                                                                value="" class="form-control solo-lectura" disabled="">
+                                                        </div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Lote</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Forma
+                                                                Farmacéutica</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Condiciones
+                                                                Especiales Requeridas del Transporte</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Registro Sanitario
+                                                                o Folio de Autorización Sanitaria de no Contar con
+                                                                Registro</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Folio de Permiso
+                                                                de Importación (Ingresado de Manera
+                                                                Presencial)</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Folio de Permiso
+                                                                de Importación VUCEM</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número
+                                                                CAS</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Razón Social de la
+                                                                Empresa Importadora</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Número de Registro
+                                                                Sanitario de Plaguicidas/Registro Sanitario de
+                                                                Nutrientes Vegetales Ante COFEPRIS</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Datos del
+                                                                Fabricante I.A (País Razón Social)</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Datos del
+                                                                Formulador</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Datos del
+                                                                Maquilador</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Uso
+                                                                Autorizado</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Tipo de
+                                                                Material</label><input type="text" value=""
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                        <div class="col-sm-4 col-md-3 col-lg-2"><label
+                                                                class="control-label text-label-left">Descripción</label><input
+                                                                type="text" value="" class="form-control solo-lectura"
+                                                                disabled=""></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="ctl00_MainContent_DivTransportes" class="panel panel-default">
+                                    <div class="panel-heading">
+                                        <h4 class="panel-title titulopanel-verifica">
+                                            <a data-toggle="collapse" data-parent="#accordion"
+                                                href="#collapsefive">Transportes</a>
+                                        </h4>
+                                    </div>
+                                    <div id="collapsefive" class="panel-collapse collapse">
+                                        <div class="panel-body contenedor-acordeon-scroll">
+                                            <div id="ctl00_MainContent_DivTransporteAutotransporte" class="row"
+                                                style="margin: 0px 4px 0px 4px">
+                                                <label class="control-label subtitulo-seccion-h2">Autotransporte</label>
+                                                <hr class="linea-titulo">
+                                                <div class="row equal-cols">
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Tipo de Permiso
+                                                            SCT</label>
+                                                        <input name="ctl00$MainContent$TRA_TipoDePermisoSCT" type="text"
+                                                            value="Autotransporte Federal de carga general."
+                                                            id="ctl00_MainContent_TRA_TipoDePermisoSCT"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Número de Permiso
+                                                            SCT</label>
+                                                        <input name="ctl00$MainContent$TRA_NumerDePermisoSCT"
+                                                            type="text" value="1123AUSM30062011021001013"
+                                                            id="ctl00_MainContent_TRA_NumerDePermisoSCT"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                </div>
+
+                                                <label class="control-label subtitulo-seccion-h3">Identificador
+                                                    Vehicular</label>
+                                                <div class="row equal-cols">
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Configuración
+                                                            Vehicular</label>
+                                                        <input name="ctl00$MainContent$TRA_ConfiuracionVehicular"
+                                                            type="text"
+                                                            value="T3S2"
+                                                            id="ctl00_MainContent_TRA_ConfiuracionVehicular"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Peso Bruto
+                                                            Vehicular</label>
+                                                        <input name="ctl00$MainContent$TRA_PesoBrutoVehicular"
+                                                            type="text" value="15000"
+                                                            id="ctl00_MainContent_TRA_PesoBrutoVehicular"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Placa VM</label>
+                                                        <input name="ctl00$MainContent$TRA_PlacaVM" type="text"
+                                                            value="221AS4" id="ctl00_MainContent_TRA_PlacaVM"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-3 col-lg-3">
+                                                        <label class="control-label text-label-left">Año Modelo VM
+                                                        </label>
+                                                        <input name="ctl00$MainContent$TRA_AnioModeloVM" type="text"
+                                                            value="2010" id="ctl00_MainContent_TRA_AnioModeloVM"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                </div>
+
+                                                <label class="control-label subtitulo-seccion-h3">Seguros</label>
+                                                <div class="row equal-cols">
+                                                    <div class="col-sm-6 col-md-4 col-lg-3">
+                                                        <label class="control-label text-label-left">Aseguradora de
+                                                            Responsabilidad Civil</label>
+                                                        <input
+                                                            name="ctl00$MainContent$TRA_AseuradoraDeResponsabilidadCivil"
+                                                            type="text" value="AXXA SEGUROS SA DE CV"
+                                                            id="ctl00_MainContent_TRA_AseuradoraDeResponsabilidadCivil"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-4 col-lg-3">
+                                                        <label class="control-label text-label-left">Póliza de
+                                                            Responsabilidad Civil</label>
+                                                        <input name="ctl00$MainContent$TRA_PolizaDeResponsabilidadCivil"
+                                                            type="text" value="150225200501"
+                                                            id="ctl00_MainContent_TRA_PolizaDeResponsabilidadCivil"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-4 col-lg-3">
+                                                        <label class="control-label text-label-left">Aseguradora Medio
+                                                            Ambiente</label>
+                                                        <input name="ctl00$MainContent$TRA_AseguradoraMedioAmbiente"
+                                                            type="text"
+                                                            id="ctl00_MainContent_TRA_AseguradoraMedioAmbiente"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                    <div class="col-sm-6 col-md-4 col-lg-3">
+                                                        <label class="control-label text-label-left">Póliza Medio
+                                                            Ambiente</label>
+                                                        <input name="ctl00$MainContent$TRA_PolizaMedioAmbiente"
+                                                            type="text" id="ctl00_MainContent_TRA_PolizaMedioAmbiente"
+                                                            class="form-control solo-lectura" disabled="">
+                                                    </div>
+                                                </div>
+
+                                                <div id="ctl00_MainContent_PnlRemolqueAuto">
+
+                                                    <label class="control-label subtitulo-seccion-h3">Remolques</label>
+                                                    <div class="row equal-cols">
+                                                        <div class="col-sm-5 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Subtipo
+                                                                Remolque</label><input type="text" value="Caja Cerrada"
+                                                                class="form-control solo-lectura-lectura"></div>
+                                                        <div class="col-sm-5 col-md-3 col-lg-3"><label
+                                                                class="control-label text-label-left">Placa</label><input
+                                                                type="text" value="51UA2E"
+                                                                class="form-control solo-lectura" disabled=""></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <br>
+
+
+                                            <br>
+
+                                            <br>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <br>
+                                    <input type="submit" name="ctl00$MainContent$ButtonNuevaConsulta"
+                                        value="Nueva Búsqueda" id="ctl00_MainContent_ButtonNuevaConsulta"
+                                        class="btn btn-primary pull-right" onclick="window.location.reload()">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="printArea">
+
+                        </div>
+                    </div>
+                    <br class="noPrint" />
+                    <br class="noPrint" />
+                    <br class="noPrint" />
+
+                </div>
+                
+
+                <script type="text/javascript">
+                    window.onload = function () {
+                        var pos = window.name || 0;
+                        window.scrollTo(0, pos);
+                    }
+                    window.onunload = function () {
+                        window.name = self.pageYOffset || (document.documentElement.scrollTop + document.body.scrollTop);
+                    }
+                </script>
+
+
+                <script type="text/javascript">
+                    $(function () { var bindDatePicker = function () { $('.datexx').datetimepicker({ format: 'YYYY-MM-DD HH:mm:ss', icons: { time: 'fa fa-clock-o', date: 'fa fa-calendar', up: 'fa fa-arrow-up', down: 'fa fa-arrow-down' } }).find('input:first').on("onblur", function () { var date = parseDate($(this).val()); if (!isValidDate(date)) { date = moment().format('YYYY-MM-DD HH:mm:ss'); } $(this).val(date); }); }; var isValidDate = function (value, format) { format = format || false; if (format) { value = parseDate(value); } var timestamp = Date.parse(value); return isNaN(timestamp) == false; }; var parseDate = function (value) { var m = value.match(/^(\d{1,2})(\/|-)?(\d{1,2})(\/|-)?(\d{4})$/); if (m) value = m[5] + '-' + ('00' + m[3]).slice(-2) + '-' + ('00' + m[1]).slice(-2); return value; }; bindDatePicker(); });
+
+
+                    $(document).ready(function () {
+
+                        $.mask.definitions['h'] = "[A-Fa-f0-9]";
+
+                        $.each($("input[mascara]"), function () {
+                            var patternMask = $(this).attr('mascara');
+                            switch (patternMask) {
+                                case "9999-99-99":
+                                    $(this).mask(patternMask, { placeholder: "_" });
+                                    break;
+                                case "GUID":
+                                    $(this).mask("hhhhhhhh-hhhh-hhhh-hhhh-hhhhhhhhhhhh");
+                                    break;
+                                default:
+                                    $(this).mask(patternMask);
+                                    break;
+                            }
+                        });
+
+                        $('.solo-lectura').prop('disabled', true);
+
+                    });
+
+                    function validarCaracteres() {
+                        supressUpdatePanelRequestErrorCharacters("#ctl00_MainContent_TxtFechaYHoraDeCertificacion");
+                        supressUpdatePanelRequestErrorCharacters("#ctl00_MainContent_TxtFechaYHoraDeOrigen");
+                    }
+
+                    function performCheck() {
+
+                        var respuesta = true;
+
+                        $('[name*="Txt"]').each(function () {
+
+                            var idEndText = $(this)[0].id.split('_')[$(this)[0].id.split('_').length - 1];
+
+                            if (($('[name*="' + idEndText + '"]')[0].value != undefined && $('[name*="' + idEndText + '"]')[0].value.trim().length == 0) ||
+                                (idEndText == "TxtIdCCP" && $(this)[0].value == "________-____-____-____-____________")) {
+                                $("#marcaError_" + idEndText).addClass("form-text-error");
+                                $("#mensajeError_" + idEndText).show();
+                                respuesta = respuesta && false;
+                                $(this).focus();
+                            }
+
+                        });
+                        return respuesta;
+                    }
+
+                    $('[name*="Txt"]').bind("blur", function (event) {
+
+                        var idEndText = $(this)[0].id.split('_')[$(this)[0].id.split('_').length - 1];
+
+                        if ($(this)[0].value != undefined && $(this)[0].value.trim().length > 0) {
+
+                            if (idEndText != "TxtIdCCP" || (idEndText == "TxtIdCCP" && $(this)[0].value != "________-____-____-____-____________")) {
+                                $("#marcaError_" + idEndText).removeClass("form-text-error");
+                                $("#mensajeError_" + idEndText).hide();
+
+                                return false;
+
+                            }
+                        }
+
+
+                        return true;
+
+                    });
+
+
+
+                </script>
+
+                <div id="dvAlertMaster"></div>
+            </div>
+
+            <div class="footer noPrint">
+            </div>
+            </div>
+        </main>
+
+        <script type="text/javascript">
+            //<![CDATA[
+            var Page_ValidationSummaries = new Array(document.getElementById("ctl00_MainContent_VsResumenErrores"));
+            //]]>
+        </script>
+
+        <script type="text/javascript">
+            //<![CDATA[
+            var ctl00_MainContent_VsResumenErrores = document.all ? document.all["ctl00_MainContent_VsResumenErrores"] : document.getElementById("ctl00_MainContent_VsResumenErrores");
+            ctl00_MainContent_VsResumenErrores.displaymode = "List";
+            ctl00_MainContent_VsResumenErrores.validationGroup = "Busqueda";
+            //]]>
+        </script>
+
+
+        <script type="text/javascript">
+            //<![CDATA[
+            $("#ctl00_MainContent_TxtIdCCP").mask("hhhhhhhh-hhhh-hhhh-hhhh-hhhhhhhhhhhh"); $(function () { var bindDatePicker = function () { $('.datexx').datetimepicker({ format: 'YYYY-MM-DD HH:mm:ss', icons: { time: 'fa fa-clock-o', date: 'fa fa-calendar', up: 'fa fa-arrow-up', down: 'fa fa-arrow-down' } }).find('input:first').on("onblur", function () { var date = parseDate($(this).val()); if (!isValidDate(date)) { date = moment().format('YYYY-MM-DD HH:mm:ss'); } $(this).val(date); }); }; var isValidDate = function (value, format) { format = format || false; if (format) { value = parseDate(value); } var timestamp = Date.parse(value); return isNaN(timestamp) == false; }; var parseDate = function (value) { var m = value.match(/^(\d{1,2})(\/|-)?(\d{1,2})(\/|-)?(\d{4})$/); if (m) value = m[5] + '-' + ('00' + m[3]).slice(-2) + '-' + ('00' + m[1]).slice(-2); return value; }; bindDatePicker(); }); $('.solo-lectura').prop('disabled', true);
+            (function (id) {
+                var e = document.getElementById(id);
+                if (e) {
+                    e.dispose = function () {
+                        Array.remove(Page_ValidationSummaries, document.getElementById(id));
+                    }
+                    e = null;
+                }
+            })('ctl00_MainContent_VsResumenErrores');
+            Sys.Application.add_init(function () {
+                $create(Sys.UI._UpdateProgress, { "associatedUpdatePanelId": null, "displayAfter": 500, "dynamicLayout": true }, null, null, $get("ctl00_MainContent_UpdateProgress1"));
+            });
+            //]]>
+        </script>
+    </form>
+ 
+
+
+    <script type="text/javascript">
+
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("ctl00_MainContent_PnlResultados").style.display = "none";
+
+            document.getElementById("ctl00_MainContent_BtnBusqueda").addEventListener("click", function () {
+            const valorInput = document.getElementById("ctl00_MainContent_TxtCaptchaNumbers").value;
+            const valorEsperado = "95395"; // Cambia esto por el valor que deseas comparar
+
+            if (valorInput === valorEsperado) {
+                document.getElementById("ctl00_MainContent_PnlResultados").style.display = "block";
+            } else {
+                document.getElementById("ctl00_MainContent_PnlResultados").style.display = "none";
+            }
+            });
+        });
+                
+        
+    </script>
+
+<footer class="main-footer noPrint">
+    <div class="list-info footer-container">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3 col-md-3 col-lg-3 footer-img">
+                    <img width="100%" src="Content/images/logofooter.svg">
+                </div>
+                <div class="col-sm-3 col-md-2 col-lg-3 parrafo-enlaces">
+                    <h5>Enlaces</h5>
+                    <ul>
+                        <li>
+                            <a href="http://www.participa.gob.mx/" style="text-decoration:none">Participa</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/publicaciones" style="text-decoration:none">Publicaciones Oficiales</a>
+                        </li>
+                        <li>
+                            <a href="http://www.ordenjuridico.gob.mx/" style="text-decoration:none">Marco Jurídico</a>
+                        </li>
+                        <li>
+                            <a href="https://consultapublicamx.inai.org.mx/vut-web/" target="_blank" style="text-decoration:none">
+                                "Plataforma Nacional de"<br>"Transparencia"
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-sm-4 col-md-3 col-lg-3 parrafo-enlaces">
+                    <h5>¿Qué es gob.mx?</h5>
+                    <p>
+                        "Es el portal único de trámites,"
+                        <br>
+                        "información y participación"
+                        <br>
+                        "cuidadana. "
+                        <a href="https://www.gob.mx/que-es-gobmx" style="text-decoration:none">Leer más</a>
+                    </p>
+                    <ul>
+                        <li>
+                            <a href="https://datos.gob.mx/" style="text-decoration:none">Portal de datos abiertos</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/accesibilidad" style="text-decoration:none">Declaración de accesibilidad</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/privacidadintegral" target="_blank" style="text-decoration:none">Aviso de privacidad integral</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/privacidadsimplificado" target="_blank" style="text-decoration:none">Aviso de privacidad simplificado</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/terminos#medidas-seguridad-informacion" target="_blank" style="text-decoration:none">Términos y condiciones</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/terminos#medidas-seguridad-informacion" target="_blank" style="text-decoration:none">Política de seguridad</a>
+                        </li>
+                        <li>
+                            <a href="https://www.gob.mx/sitemap" target="_blank" style="text-decoration:none">Mapa de sitio</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-sm-2 col-md-3 col-lg-3 parrafo-titulo">
+                    <p>
+                        <a href="https://www.gob.mx/tramites/ficha/presentacion-de-quejas-y-denuncias-en-la-sfp/SFP54" style="text-decoration:none; font-size: 15px;">
+                            <br>
+                            "Denuncia contra servidores públicos"
+                        </a>
+                    </p>
+                    <h5>Síguenos en</h5>
+                    <ul class="list-inline">
+                        <li>
+                            <a class="social-icon share-info facebook" target="_blank" href="https://www.facebook.com/gobmexico/" aria-label="Facebook de presidencia" style="text-decoration:none"></a>
+                        </li>
+                        <li>
+                            <a class="social-icon  share-info twitter" target="_blank" href="https://twitter.com/GobiernoMX" aria-label="Twitter de presidencia" style="text-decoration:none"></a>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid gobmx-footer">
+        <div class="row">
+            <div class="col">
+                <br><br>
+            </div>
+        </div>
+    </div>
+    <img src="https://sb.scorecardresearch.com/p?c1=2&c2=17183199&ns_site=gobmx&name=verificacfdi.facturaelectronica.index" height="1" width="1" alt="*" class="vh">
+</footer>
+</body>
+
+<!-- Mirrored from verificacfdi.facturaelectronica.sat.gob.mx/verificaccp/default.aspx?IdCCP=CCC1DE50-B975-4092-9CD6-F21863440904&FechaOrig=2025-06-05T22:00:00&FechaTimb=2025-06-05T17:10:20 by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 27 Sep 2025 19:38:43 GMT -->
+
+</html>

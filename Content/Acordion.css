@@ -1,0 +1,47 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@700&amp;display=swap");
+
+
+.card {
+   
+    width: 100%;
+    background: #f9f9f9;
+    box-shadow: 1px 1px 5px lightgrey;
+    padding: 10px;
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+}
+.card2 {
+    width: 100%;
+    background: #f9f9f9;
+    box-shadow: 1px 1px 5px lightgrey;
+    padding: 10px;
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+}
+#accordion {
+    margin: auto;
+    max-width: 100%;
+}
+
+.panel-heading a {
+    display: block;
+    position: relative;
+    font-weight: bold;
+}
+
+    .panel-heading a::after {
+        content: "";
+        border: solid black;
+        border-width: 0 3px 3px 0;
+        display: inline-block;
+        padding: 5px;
+        position: absolute;
+        right: 0;
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    .panel-heading a[aria-expanded=true]::after {
+        transform: rotate(-135deg);
+        top: 5px;
+    }
